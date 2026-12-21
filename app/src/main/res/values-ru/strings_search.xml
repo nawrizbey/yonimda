@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_field_label">Поиск</string>
+    <string name="search_categories">КАТЕГОРИИ</string>
+    <string name="search_venues">МЕСТА</string>
+    <string name="search_all_results">Все результаты</string>
+    <string name="search_by_price">ПОИСК ПО ЦЕНЕ</string>
+    <string name="search_recent">НЕДАВНИЕ ЗАПРОСЫ</string>
+    <plurals name="search_venue_count">
+        <item quantity="one">%d место</item>
+        <item quantity="few">%d места</item>
+        <item quantity="many">%d мест</item>
+        <item quantity="other">%d места</item>
+    </plurals>
+    <string name="search_no_results">Ничего не найдено</string>
+    <string name="search_no_results_hint">Попробуйте с ценой: «обед 20 000»</string>
+    <plurals name="search_budget_banner">
+        <item quantity="one">%d предложение по цене</item>
+        <item quantity="few">%d предложения по цене</item>
+        <item quantity="many">%d предложений по цене</item>
+        <item quantity="other">%d предложения по цене</item>
+    </plurals>
+    <string name="search_budget_banner_empty">Поиск по цене</string>
+    <string name="search_budget_banner_sub">%1$s · %2$s</string>
+    <string name="search_budget_understood">МЫ ПОНЯЛИ ЗАПРОС ТАК</string>
+    <string name="search_budget_what">Что:</string>
+    <string name="search_budget_price">Бюджет:</string>
+    <string name="search_budget_distance">Расстояние:</string>
+    <plurals name="search_budget_count">
+        <item quantity="one">%d предложение</item>
+        <item quantity="few">%d предложения</item>
+        <item quantity="many">%d предложений</item>
+        <item quantity="other">%d предложения</item>
+    </plurals>
+    <string name="search_budget_cheapest_first">Сначала дешевле</string>
+    <string name="search_budget_currency">сум</string>
+    <string name="search_budget_empty">По этому запросу ничего не найдено</string>
+    <string name="search_budget_note">Если подходящего места нет, ваш запрос покажут ближайшим заведениям как &lt;b&gt;спрос&lt;/b&gt; — они смогут добавить блюдо по такой цене.</string>
+    <string name="search_budget_hint">Например: обед до 20 000 сум</string>
+    <string name="search_budget_price_stale">Устаревшая цена</string>
+</resources>

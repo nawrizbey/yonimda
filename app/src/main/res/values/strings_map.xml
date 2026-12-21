@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Xarita -->
+    <string name="map_search_hint">Joy yoki xizmatni qidiring</string>
+    <string name="map_search_cd">Qidiruv</string>
+    <string name="map_filter_all">Barchasi</string>
+    <string name="map_my_location">Mening joylashuvim</string>
+    <string name="map_selected_venue">Tanlangan maskan</string>
+    <string name="map_rating_line">(%1$d) · %2$s</string>
+    <string name="map_directions">Yoʻnalish</string>
+    <string name="map_details">Batafsil</string>
+    <string name="map_close_preview">Yopish</string>
+    <string name="map_load_error">Xaritadagi joylarni yuklab boʻlmadi</string>
+    <string name="map_network_error">Internet aloqasi yoʻq</string>
+    <string name="map_retry">Qayta urinish</string>
+    <string name="map_empty">Bu toifada hozircha joy yoʻq</string>
+    <string name="map_location_denied">Joylashuvga ruxsat berilmagan</string>
+    <string name="map_location_unknown">Joylashuvingizni aniqlab boʻlmadi</string>
+    <string name="map_venues_cd">Xaritada %1$d ta joy</string>
+
+    <!-- Yoʻnalish -->
+    <string name="map_route_back">Orqaga</string>
+    <string name="map_route_from_me">Mening joylashuvim</string>
+    <string name="map_route_from_demo">Urganch markazi (namuna)</string>
+    <string name="map_route_swap">Manzillarni almashtirish</string>
+    <string name="map_route_details">Yoʻnalish tafsilotlari</string>
+    <string name="map_route_map_cd">Xaritada yoʻnalish: %1$s dan %2$s gacha</string>
+    <string name="map_mode_foot">Piyoda</string>
+    <string name="map_mode_car">Mashina</string>
+    <string name="map_mode_bus">Avtobus</string>
+    <string name="map_mode_taxi">Taksi</string>
+    <string name="map_mode_soon">Tez orada</string>
+    <string name="map_mode_cd">%1$s, %2$s</string>
+    <string name="map_route_start">Boshlash</string>
+    <string name="map_route_loading">Yoʻnalish hisoblanmoqda…</string>
+    <string name="map_route_no_route">Bu manzilgacha yoʻl topilmadi</string>
+    <string name="map_route_unavailable">Yoʻnalish xizmati vaqtincha ishlamayapti. Birozdan soʻng qayta urinib koʻring.</string>
+    <string name="map_route_error">Yoʻnalishni yuklab boʻlmadi</string>
+    <string name="map_route_venue_error">Maskan maʼlumotlarini yuklab boʻlmadi</string>
+    <string name="map_location_needed_title">Joylashuvingiz kerak</string>
+    <string name="map_location_needed_text">Yoʻnalishni chizish uchun joylashuvingizga ruxsat bering. Yoki namuna sifatida Urganch markazidan koʻring.</string>
+    <string name="map_location_off_text">Joylashuvingizni aniqlab boʻlmadi. GPS yoqilganini tekshiring yoki namuna sifatida Urganch markazidan koʻring.</string>
+    <string name="map_location_allow">Ruxsat berish</string>
+    <string name="map_location_settings">Sozlamalarni ochish</string>
+    <string name="map_use_demo">Urganch markazidan</string>
+    <string name="map_steps_title">Yoʻl koʻrsatmalari</string>
+
+    <!-- Navigatsiya -->
+    <string name="map_nav_then">Keyin: %1$s</string>
+    <string name="map_nav_recenter">Markazlash</string>
+    <string name="map_nav_rerouting">Yoʻnalish qayta hisoblanmoqda…</string>
+    <string name="map_nav_end">Tugatish</string>
+    <string name="map_nav_arrive_at">%1$s da yetib borasiz</string>
+    <string name="map_nav_arrived">Manzilga yetib keldingiz</string>
+    <string name="map_nav_close">Yopish</string>
+    <string name="map_nav_m">%1$d m</string>
+    <string name="map_nav_km">%1$s km</string>
+    <string name="map_nav_min">%1$d daq</string>
+    <string name="map_nav_h_min">%1$d soat %2$d daq</string>
+    <string name="map_nav_follow_route">Yoʻnalish boʻyicha harakatlaning</string>
+    <string name="map_nav_demo_hint">Navigatsiya haqiqiy joylashuvingizdan boshlanadi. Avval joylashuvingizni aniqlang.</string>
+    <string name="map_nav_use_location">Joylashuvimdan boshlash</string>
+    <string name="map_about_title">Xarita haqida</string>
+    <string name="map_about_server">Xarita va yoʻnalishlar Yonimda serverida ishlaydi (4aral.uz). Tashqi xarita xizmatlariga bogʻliq emas.</string>
+    <string name="map_about_osm">Xarita maʼlumotlari: © OpenStreetMap hissa qoʻshuvchilari (ODbL litsenziyasi). Xarita sxemasi: © OpenMapTiles.</string>
+    <string name="map_about_names">Koʻcha va joy nomlari oʻzbek lotin yozuviga moslashtirilgan.</string>
+    <string name="map_about_report">Xatoni koʻrsangiz, Profil → Yordam va aloqa orqali xabar bering.</string>
+    <string name="map_about_license">Litsenziya</string>
+    <string name="map_about_close">Yopish</string>
+</resources>

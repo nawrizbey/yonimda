@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_back">Back</string>
+    <string name="ui_clear">Clear</string>
+    <string name="ui_close">Close</string>
+    <string name="ui_share">Share</string>
+    <string name="ui_search">Search</string>
+    <string name="ui_search_hint">Search for a place or service</string>
+    <string name="ui_save">Save</string>
+    <string name="ui_unsave">Remove from saved</string>
+    <string name="ui_show_on_map">Show on map</string>
+    <string name="ui_see_all">See all</string>
+    <string name="ui_retry">Try again</string>
+    <string name="ui_loading">Loading…</string>
+    <string name="ui_error_title">Something went wrong</string>
+    <string name="ui_error_network">Check your internet connection and try again</string>
+    <string name="ui_error_generic">Could not load data</string>
+    <string name="ui_empty_title">Nothing found</string>
+    <string name="ui_photo_placeholder">Photo placeholder</string>
+    <string name="ui_open">Open</string>
+    <string name="ui_closed">Closed</string>
+    <string name="ui_verified">Verified</string>
+    <string name="ui_no_rating">New</string>
+    <string name="ui_rating_cd">Rating %1$s, %2$d reviews</string>
+    <string name="ui_distance_cd">Distance: %1$s</string>
+    <string name="ui_nav_home">Home</string>
+    <string name="ui_nav_map">Map</string>
+    <string name="ui_nav_saved">Saved</string>
+    <string name="ui_nav_profile">Profile</string>
+    <string name="ui_demo">Demo</string>
+</resources>

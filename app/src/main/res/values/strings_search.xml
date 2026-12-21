@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_field_label">Qidiruv</string>
+    <string name="search_categories">TOIFALAR</string>
+    <string name="search_venues">JOYLAR</string>
+    <string name="search_all_results">Barcha natijalarni koʻrish</string>
+    <string name="search_by_price">NARX BOʻYICHA QIDIRING</string>
+    <string name="search_recent">SOʻNGGI QIDIRUVLAR</string>
+    <plurals name="search_venue_count">
+        <item quantity="one">%d ta joy</item>
+        <item quantity="other">%d ta joy</item>
+    </plurals>
+    <string name="search_no_results">Hech narsa topilmadi</string>
+    <string name="search_no_results_hint">Narx bilan yozib koʻring: «tushlik 20 000»</string>
+    <plurals name="search_budget_banner">
+        <item quantity="one">Narx boʻyicha %d ta taklif</item>
+        <item quantity="other">Narx boʻyicha %d ta taklif</item>
+    </plurals>
+    <string name="search_budget_banner_empty">Narx boʻyicha qidirish</string>
+    <string name="search_budget_banner_sub">%1$s · %2$s</string>
+    <string name="search_budget_understood">SOʻROVINGIZDAN TUSHUNDIK</string>
+    <string name="search_budget_what">Nima:</string>
+    <string name="search_budget_price">Byudjet:</string>
+    <string name="search_budget_distance">Masofa:</string>
+    <plurals name="search_budget_count">
+        <item quantity="one">%d ta taklif</item>
+        <item quantity="other">%d ta taklif</item>
+    </plurals>
+    <string name="search_budget_cheapest_first">Eng arzoni birinchi</string>
+    <string name="search_budget_currency">soʻm</string>
+    <string name="search_budget_empty">Bu soʻrov boʻyicha taklif topilmadi</string>
+    <string name="search_budget_note">Mos joy topilmasa, soʻrovingiz yaqin atrofdagi bizneslarga &lt;b&gt;talab&lt;/b&gt; sifatida koʻrsatiladi — ular shu narxdagi taomni qoʻshishi mumkin.</string>
+    <string name="search_budget_hint">Masalan: tushlik 20 000 soʻmgacha</string>
+    <string name="search_budget_price_stale">Eskirgan narx</string>
+</resources>

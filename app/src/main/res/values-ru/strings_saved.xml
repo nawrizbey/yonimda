@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="saved_title">Сохранённое</string>
+    <plurals name="saved_count">
+        <item quantity="one">%1$d место</item>
+        <item quantity="few">%1$d места</item>
+        <item quantity="many">%1$d мест</item>
+        <item quantity="other">%1$d места</item>
+    </plurals>
+    <string name="saved_chip">%1$s · %2$d</string>
+    <string name="saved_all">Все</string>
+    <string name="saved_empty_title">Пока ничего не сохранено</string>
+    <string name="saved_empty_text">Сохраняйте понравившиеся места значком закладки — они появятся здесь</string>
+    <string name="saved_empty_filter">В этой категории нет сохранённых мест</string>
+    <string name="saved_guest_title">Войдите, чтобы сохранять</string>
+    <string name="saved_guest_text">Войдите по номеру телефона и храните любимые места в одном месте</string>
+    <string name="saved_login">Войти</string>
+    <string name="saved_removed">«%1$s» удалено из сохранённого</string>
+    <string name="saved_undo">Вернуть</string>
+    <string name="saved_remove_failed">Не удалось удалить. Попробуйте ещё раз</string>
+    <string name="saved_remove_cd">%1$s — удалить из сохранённого</string>
+</resources>

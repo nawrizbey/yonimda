@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Profile</string>
+    <string name="profile_avatar_cd">Profile picture</string>
+    <string name="profile_guest">Guest</string>
+    <string name="profile_guest_subtitle">Not signed in</string>
+    <string name="profile_login">Sign in</string>
+    <string name="profile_no_name">No name yet</string>
+    <string name="profile_student_verified">Student · verified</string>
+    <string name="profile_student_pending">Student · under review</string>
+    <string name="profile_student_rejected">Student · rejected</string>
+    <string name="profile_section_settings">SETTINGS</string>
+    <string name="profile_language">Language</string>
+    <string name="profile_city">City</string>
+    <string name="profile_section_venues">PLACES</string>
+    <string name="profile_add_venue">Add a place</string>
+    <string name="profile_business">Business panel</string>
+    <string name="profile_business_hint">Own a business?</string>
+    <string name="profile_section_student">STUDENT</string>
+    <string name="profile_student_discounts">Student discounts</string>
+    <string name="profile_qr">QR code</string>
+    <string name="profile_section_help">HELP</string>
+    <string name="profile_help">Help and contact</string>
+    <string name="profile_about">About the app</string>
+    <string name="profile_logout">Sign out</string>
+    <string name="profile_logout_title">Sign out?</string>
+    <string name="profile_logout_text">You\'ll need to sign in again to see saved places and your student QR code.</string>
+    <string name="profile_cancel">Cancel</string>
+    <string name="profile_close">Close</string>
+    <string name="profile_choose_language">Choose language</string>
+    <string name="profile_choose_city">Choose city</string>
+    <string name="profile_city_error">Couldn\'t load the list of cities</string>
+    <string name="profile_city_save_error">Couldn\'t save the city. Please try again.</string>
+    <string name="profile_me_error">Couldn\'t refresh your profile</string>
+    <string name="profile_selected_cd">Selected</string>
+</resources>

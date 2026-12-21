@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_logo">Yonimda</string>
+    <string name="home_logo_cd">Yonimda logotipi</string>
+    <string name="home_city_default">Urganch</string>
+    <string name="home_city_cd">Shaharni tanlash: %1$s</string>
+    <string name="home_title">Qayerga boramiz?</string>
+    <string name="home_search_hint">Masalan: tushlik 20 000 soʻmgacha</string>
+    <string name="home_afisha_title">Bugun nima bor?</string>
+    <string name="home_afisha_link">Afisha</string>
+    <string name="home_afisha_empty">Bugun boshqa seans qolmadi</string>
+    <string name="home_poster_cd">Poster</string>
+    <string name="home_nearby_title">Yaqin atrofda</string>
+    <string name="home_nearby_map">Xaritada koʻrish</string>
+    <string name="home_nearby_empty">Yaqin atrofda joy topilmadi</string>
+    <string name="home_location_hint">Joylashuvga ruxsat bering — eng yaqin joylarni koʻrsatamiz</string>
+    <string name="home_location_allow">Ruxsat berish</string>
+</resources>

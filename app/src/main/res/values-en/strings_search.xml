@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="search_field_label">Search</string>
+    <string name="search_categories">CATEGORIES</string>
+    <string name="search_venues">PLACES</string>
+    <string name="search_all_results">See all results</string>
+    <string name="search_by_price">SEARCH BY PRICE</string>
+    <string name="search_recent">RECENT SEARCHES</string>
+    <plurals name="search_venue_count">
+        <item quantity="one">%d place</item>
+        <item quantity="other">%d places</item>
+    </plurals>
+    <string name="search_no_results">Nothing found</string>
+    <string name="search_no_results_hint">Try adding a price: “lunch 20 000”</string>
+    <plurals name="search_budget_banner">
+        <item quantity="one">%d offer within your budget</item>
+        <item quantity="other">%d offers within your budget</item>
+    </plurals>
+    <string name="search_budget_banner_empty">Search by price</string>
+    <string name="search_budget_banner_sub">%1$s · %2$s</string>
+    <string name="search_budget_understood">WHAT WE UNDERSTOOD</string>
+    <string name="search_budget_what">What:</string>
+    <string name="search_budget_price">Budget:</string>
+    <string name="search_budget_distance">Distance:</string>
+    <plurals name="search_budget_count">
+        <item quantity="one">%d offer</item>
+        <item quantity="other">%d offers</item>
+    </plurals>
+    <string name="search_budget_cheapest_first">Cheapest first</string>
+    <string name="search_budget_currency">soʻm</string>
+    <string name="search_budget_empty">No offers found for this request</string>
+    <string name="search_budget_note">If nothing matches, your request is shown to nearby businesses as &lt;b&gt;demand&lt;/b&gt; — they may add a dish at this price.</string>
+    <string name="search_budget_hint">E.g. lunch under 20,000 soʻm</string>
+    <string name="search_budget_price_stale">Outdated price</string>
+</resources>

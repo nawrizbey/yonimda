@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_logo">Yonimda</string>
+    <string name="home_logo_cd">Yonimda logo</string>
+    <string name="home_city_default">Urgench</string>
+    <string name="home_city_cd">Choose city: %1$s</string>
+    <string name="home_title">Where to?</string>
+    <string name="home_search_hint">E.g. lunch under 20,000 soʻm</string>
+    <string name="home_afisha_title">What’s on today?</string>
+    <string name="home_afisha_link">Events</string>
+    <string name="home_afisha_empty">No more shows today</string>
+    <string name="home_poster_cd">Poster</string>
+    <string name="home_nearby_title">Nearby</string>
+    <string name="home_nearby_map">View on map</string>
+    <string name="home_nearby_empty">Nothing found nearby</string>
+    <string name="home_location_hint">Allow location access to see the closest places</string>
+    <string name="home_location_allow">Allow</string>
+</resources>

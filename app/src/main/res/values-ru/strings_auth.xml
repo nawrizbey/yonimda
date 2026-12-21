@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_title">Вход</string>
+    <string name="auth_phone_title">Ваш номер телефона</string>
+    <string name="auth_phone_subtitle">Мы отправим 5-значный код подтверждения по SMS.</string>
+    <string name="auth_phone_label">Номер телефона</string>
+    <string name="auth_send_code">Получить код</string>
+    <string name="auth_code_title">Введите код</string>
+    <string name="auth_code_subtitle">5-значный код, отправленный по SMS на номер %1$s</string>
+    <string name="auth_code_label">Код подтверждения</string>
+    <string name="auth_change_phone">Изменить номер</string>
+    <string name="auth_resend_in">Отправить код повторно · %1$s</string>
+    <string name="auth_resend">Отправить код повторно</string>
+    <string name="auth_code_sent">Новый код отправлен</string>
+    <string name="auth_dev_code">Тестовый код: %1$s</string>
+    <string name="auth_dev_code_cd">Тестовый код %1$s. Нажмите, чтобы ввести</string>
+    <string name="auth_verify">Подтвердить</string>
+    <string name="auth_name_title">Как вас зовут?</string>
+    <string name="auth_name_subtitle">Имя будет видно рядом с вашими отзывами. Его можно добавить и позже.</string>
+    <string name="auth_name_label">Имя</string>
+    <string name="auth_name_placeholder">Например, Дилноза</string>
+    <string name="auth_name_save">Продолжить</string>
+    <string name="auth_name_skip">Пропустить</string>
+    <string name="auth_error_invalid_phone">Неверный номер. Введите 9 цифр.</string>
+    <string name="auth_error_invalid_code">Неверный код. Проверьте и введите ещё раз.</string>
+    <string name="auth_error_code_expired">Срок действия кода истёк. Получите новый код.</string>
+    <string name="auth_error_too_many_attempts">Слишком много попыток. Получите новый код.</string>
+    <string name="auth_error_too_many_requests">Слишком частые запросы. Подождите немного и попробуйте снова.</string>
+    <string name="auth_error_daily_limit">Дневной лимит SMS исчерпан. Попробуйте завтра.</string>
+    <string name="auth_error_sms_failed">Не удалось отправить SMS. Попробуйте чуть позже.</string>
+    <string name="auth_error_network">Нет подключения к интернету. Проверьте и попробуйте снова.</string>
+    <string name="auth_error_user_blocked">Ваш аккаунт заблокирован. Обратитесь в поддержку.</string>
+    <string name="auth_error_generic">Что-то пошло не так. Попробуйте снова.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_logo_cd">Yonimda logo</string>
+    <string name="onboarding_tagline">Places nearby — with prices, student discounts and directions.</string>
+    <string name="onboarding_choose_language">CHOOSE LANGUAGE</string>
+    <string name="onboarding_language_group_cd">Language</string>
+    <string name="onboarding_login">Sign in with phone number</string>
+    <string name="onboarding_guest">Continue as guest</string>
+</resources>

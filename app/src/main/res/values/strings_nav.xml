@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_home">Bosh sahifa</string>
+    <string name="nav_map">Xarita</string>
+    <string name="nav_saved">Saqlangan</string>
+    <string name="nav_profile">Profil</string>
+</resources>

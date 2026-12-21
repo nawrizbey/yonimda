@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search_hint">Найдите место или услугу</string>
+    <string name="map_search_cd">Поиск</string>
+    <string name="map_filter_all">Все</string>
+    <string name="map_my_location">Моё местоположение</string>
+    <string name="map_selected_venue">Выбранное место</string>
+    <string name="map_rating_line">(%1$d) · %2$s</string>
+    <string name="map_directions">Маршрут</string>
+    <string name="map_details">Подробнее</string>
+    <string name="map_close_preview">Закрыть</string>
+    <string name="map_load_error">Не удалось загрузить места на карте</string>
+    <string name="map_network_error">Нет подключения к интернету</string>
+    <string name="map_retry">Повторить</string>
+    <string name="map_empty">В этой категории пока нет мест</string>
+    <string name="map_location_denied">Нет доступа к местоположению</string>
+    <string name="map_location_unknown">Не удалось определить ваше местоположение</string>
+    <string name="map_venues_cd">%1$d мест на карте</string>
+
+    <string name="map_route_back">Назад</string>
+    <string name="map_route_from_me">Моё местоположение</string>
+    <string name="map_route_from_demo">Центр Ургенча (пример)</string>
+    <string name="map_route_swap">Поменять местами</string>
+    <string name="map_route_details">Детали маршрута</string>
+    <string name="map_route_map_cd">Маршрут на карте: от %1$s до %2$s</string>
+    <string name="map_mode_foot">Пешком</string>
+    <string name="map_mode_car">Авто</string>
+    <string name="map_mode_bus">Автобус</string>
+    <string name="map_mode_taxi">Такси</string>
+    <string name="map_mode_soon">Скоро</string>
+    <string name="map_mode_cd">%1$s, %2$s</string>
+    <string name="map_route_start">Начать</string>
+    <string name="map_route_loading">Строим маршрут…</string>
+    <string name="map_route_no_route">Маршрут до этого места не найден</string>
+    <string name="map_route_unavailable">Сервис маршрутов временно недоступен. Попробуйте чуть позже.</string>
+    <string name="map_route_error">Не удалось загрузить маршрут</string>
+    <string name="map_route_venue_error">Не удалось загрузить данные места</string>
+    <string name="map_location_needed_title">Нужно ваше местоположение</string>
+    <string name="map_location_needed_text">Разрешите доступ к местоположению, чтобы построить маршрут. Или посмотрите пример от центра Ургенча.</string>
+    <string name="map_location_off_text">Не удалось определить местоположение. Проверьте, включён ли GPS, или посмотрите пример от центра Ургенча.</string>
+    <string name="map_location_allow">Разрешить</string>
+    <string name="map_location_settings">Открыть настройки</string>
+    <string name="map_use_demo">От центра Ургенча</string>
+    <string name="map_steps_title">Инструкции</string>
+
+    <!-- Navigatsiya -->
+    <string name="map_nav_then">Затем: %1$s</string>
+    <string name="map_nav_recenter">Центрировать</string>
+    <string name="map_nav_rerouting">Маршрут перестраивается…</string>
+    <string name="map_nav_end">Завершить</string>
+    <string name="map_nav_arrive_at">Прибытие в %1$s</string>
+    <string name="map_nav_arrived">Вы прибыли</string>
+    <string name="map_nav_close">Закрыть</string>
+    <string name="map_nav_m">%1$d м</string>
+    <string name="map_nav_km">%1$s км</string>
+    <string name="map_nav_min">%1$d мин</string>
+    <string name="map_nav_h_min">%1$d ч %2$d мин</string>
+    <string name="map_nav_follow_route">Следуйте по маршруту</string>
+    <string name="map_nav_demo_hint">Навигация начинается от вашего реального местоположения. Сначала определите его.</string>
+    <string name="map_nav_use_location">Начать от моего местоположения</string>
+    <string name="map_about_title">О карте</string>
+    <string name="map_about_server">Карта и маршруты работают на сервере Yonimda (4aral.uz) и не зависят от сторонних картографических сервисов.</string>
+    <string name="map_about_osm">Картографические данные: © участники OpenStreetMap (лицензия ODbL). Схема карты: © OpenMapTiles.</string>
+    <string name="map_about_names">Названия улиц и мест приведены к узбекской латинице.</string>
+    <string name="map_about_report">Заметили ошибку? Сообщите через Профиль → Помощь и связь.</string>
+    <string name="map_about_license">Лицензия</string>
+    <string name="map_about_close">Закрыть</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_map_cd">View on map</string>
+    <string name="category_filters_cd">Sorting and filters</string>
+    <string name="category_sort_distance">By distance</string>
+    <string name="category_sort_price">Cheapest first</string>
+    <string name="category_sort_rating">By rating</string>
+    <string name="category_open_now">Open now</string>
+    <string name="category_discount">Student discount</string>
+    <string name="category_within_1km">Within 1 km</string>
+    <string name="category_free">Free</string>
+    <string name="category_today">Today</string>
+    <string name="category_tomorrow">Tomorrow</string>
+    <string name="category_kids">For kids</string>
+    <string name="category_section_languages">Languages</string>
+    <string name="category_section_it">IT</string>
+    <string name="category_section_exact">Sciences</string>
+    <string name="category_empty">No places match these filters</string>
+    <string name="category_reset">Clear filters</string>
+    <string name="category_load_more_error">Couldn’t load. Retry</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Помощь и связь</string>
+    <string name="help_intro">Напишите вопрос, предложение или об ошибке — наша команда читает каждое сообщение.</string>
+    <string name="help_section_feedback">НАПИШИТЕ НАМ</string>
+    <string name="help_message_label">Сообщение</string>
+    <string name="help_message_placeholder">О чём вы хотите написать?</string>
+    <string name="help_contact_label">Контакт для связи (необязательно)</string>
+    <string name="help_contact_placeholder">Номер телефона или Telegram</string>
+    <string name="help_send">Отправить</string>
+    <string name="help_sent_title">Спасибо!</string>
+    <string name="help_sent_text">Ваше сообщение получено. При необходимости мы с вами свяжемся.</string>
+    <string name="help_send_another">Написать ещё</string>
+    <string name="help_error_network">Нет подключения к интернету. Проверьте и попробуйте снова.</string>
+    <string name="help_error_generic">Не удалось отправить сообщение. Попробуйте снова.</string>
+    <string name="help_section_about">О ПРИЛОЖЕНИИ</string>
+    <string name="help_about_text">Yonimda — городской гид для студентов. Помогает находить кафе, кинотеатры, театры и учебные центры рядом — с ценами, студенческими скидками и маршрутом. Первый город — Ургенч.</string>
+    <string name="help_version">Версия %1$s</string>
+</resources>

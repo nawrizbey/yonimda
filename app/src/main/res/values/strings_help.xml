@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Yordam va aloqa</string>
+    <string name="help_intro">Savol, taklif yoki xato haqida yozing — jamoamiz har bir xabarni oʻqib chiqadi.</string>
+    <string name="help_section_feedback">BIZGA YOZING</string>
+    <string name="help_message_label">Xabar</string>
+    <string name="help_message_placeholder">Nima haqida yozmoqchisiz?</string>
+    <string name="help_contact_label">Aloqa uchun (ixtiyoriy)</string>
+    <string name="help_contact_placeholder">Telefon raqam yoki Telegram</string>
+    <string name="help_send">Yuborish</string>
+    <string name="help_sent_title">Rahmat!</string>
+    <string name="help_sent_text">Xabaringiz qabul qilindi. Kerak boʻlsa, siz bilan bogʻlanamiz.</string>
+    <string name="help_send_another">Yana yozish</string>
+    <string name="help_error_network">Internet aloqasi yoʻq. Tekshirib, qayta urinib koʻring.</string>
+    <string name="help_error_generic">Xabarni yuborib boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="help_section_about">ILOVA HAQIDA</string>
+    <string name="help_about_text">Yonimda — talabalar uchun shahar qoʻllanmasi. Yaqin atrofdagi kafe, kinoteatr, teatr va oʻquv markazlarini narxi, talaba chegirmasi va yoʻli bilan topishga yordam beradi. Birinchi shahar — Urganch.</string>
+    <string name="help_version">Versiya %1$s</string>
+</resources>

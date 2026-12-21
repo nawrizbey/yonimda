@@ -1,0 +1,49 @@
+# --- Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/.idea/
+.DS_Store
+
+# --- Builds (APK goes to GitHub Releases, not into git)
+/dist/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# --- Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# --- Secrets — never commit
+vsp.txt
+.env
+backend/.env
+*.pem
+id_rsa*
+
+# --- Generated backend data
+backend/osrm-data/
+
+# --- Pitch preparation (local only)
+docs/CHECKPOINT_JAVOBLAR.md
+docs/HAKAM_SAVOLLARI.md
+docs/NUTQ_MATNI.md
+docs/ISBOT_YIGISH.md
+docs/PROJECT_BRIEF.md
+docs/PLAN.md
+docs/pitch-deck/
+docs/demo-video/
+docs/Yonimda_MVP_demo.mp4
+docs/Yonimda_MVP_demo_small.mp4
+*.log
+*.mbtree

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_back">Назад</string>
+    <string name="ui_clear">Очистить</string>
+    <string name="ui_close">Закрыть</string>
+    <string name="ui_share">Поделиться</string>
+    <string name="ui_search">Поиск</string>
+    <string name="ui_search_hint">Найдите место или услугу</string>
+    <string name="ui_save">Сохранить</string>
+    <string name="ui_unsave">Убрать из сохранённых</string>
+    <string name="ui_show_on_map">Показать на карте</string>
+    <string name="ui_see_all">Все</string>
+    <string name="ui_retry">Повторить</string>
+    <string name="ui_loading">Загрузка…</string>
+    <string name="ui_error_title">Что-то пошло не так</string>
+    <string name="ui_error_network">Проверьте подключение к интернету и попробуйте снова</string>
+    <string name="ui_error_generic">Не удалось загрузить данные</string>
+    <string name="ui_empty_title">Ничего не найдено</string>
+    <string name="ui_photo_placeholder">Место для фото</string>
+    <string name="ui_open">Открыто</string>
+    <string name="ui_closed">Закрыто</string>
+    <string name="ui_verified">Проверено</string>
+    <string name="ui_no_rating">Новое</string>
+    <string name="ui_rating_cd">Рейтинг %1$s, отзывов: %2$d</string>
+    <string name="ui_distance_cd">Расстояние: %1$s</string>
+    <string name="ui_nav_home">Главная</string>
+    <string name="ui_nav_map">Карта</string>
+    <string name="ui_nav_saved">Сохранённое</string>
+    <string name="ui_nav_profile">Профиль</string>
+    <string name="ui_demo">Демо</string>
+</resources>

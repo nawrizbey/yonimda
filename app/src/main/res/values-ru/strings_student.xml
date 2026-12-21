@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="student_title">Студенческая скидка</string>
+    <string name="student_subtitle">Действует в заведениях-партнёрах</string>
+    <string name="student_subtitle_form">Подтверждение статуса студента</string>
+
+    <string name="student_guest_title">Войдите, чтобы получить скидку</string>
+    <string name="student_guest_text">Войдите по номеру телефона, подтвердите студенческий билет и получайте скидки в заведениях-партнёрах</string>
+    <string name="student_login">Войти</string>
+
+    <string name="student_form_title">Подтвердите, что вы студент</string>
+    <string name="student_form_text">Отправьте свои данные и фото студенческого билета. После проверки здесь появится QR-код скидки.</string>
+    <string name="student_full_name">Имя и фамилия</string>
+    <string name="student_full_name_hint">Например, Дилноза Рахимова</string>
+    <string name="student_university">Вуз</string>
+    <string name="student_university_hint">Например, УрГУ</string>
+    <string name="student_course">Курс</string>
+    <string name="student_course_n">%1$d курс</string>
+    <string name="student_card_photo">Фото студенческого билета</string>
+    <string name="student_card_photo_hint">Имя, вуз и срок действия должны быть хорошо видны</string>
+    <string name="student_pick_photo">Выбрать фото</string>
+    <string name="student_change_photo">Выбрать другое фото</string>
+    <string name="student_photo_cd">Выбранное фото билета</string>
+    <string name="student_submit">Отправить</string>
+    <string name="student_required">Обязательное поле</string>
+    <string name="student_photo_required">Выберите фото билета</string>
+    <string name="student_err_photo_too_large">Фото слишком большое. Выберите поменьше</string>
+    <string name="student_err_invalid_photo">Не удалось открыть фото. Выберите другое</string>
+    <string name="student_err_submit">Не удалось отправить. Попробуйте ещё раз</string>
+
+    <string name="student_pending_title">На проверке</string>
+    <string name="student_pending_text">Заявка рассматривается. После подтверждения здесь появится QR-код скидки.</string>
+    <string name="student_rejected_title">Заявка отклонена</string>
+    <string name="student_rejected_reason">Причина: %1$s</string>
+    <string name="student_rejected_text">Проверьте данные и отправьте фото билета ещё раз.</string>
+    <string name="student_resubmit">Отправить снова</string>
+
+    <string name="student_verified">Подтверждено</string>
+    <string name="student_uni_course">%1$s · %2$d курс</string>
+    <string name="student_discount_generic">Студенческая скидка</string>
+    <string name="student_discount_chip">−%1$d%% %2$s</string>
+    <string name="student_discount_chip_short">−%1$d%%</string>
+    <string name="student_qr_cd">QR-код скидки</string>
+    <string name="student_show_cashier">Покажите кассиру · код обновится через %1$s</string>
+    <string name="student_show_cashier_static">Покажите кассиру · код обновляется каждые 5 минут</string>
+    <string name="student_refreshing">Код обновляется…</string>
+    <string name="student_qr_error">Не удалось загрузить QR-код</string>
+    <string name="student_hours">Ежедневно %1$s</string>
+    <string name="student_note_scan">Каждое сканирование засчитывается как визит в бизнес-панели</string>
+    <string name="student_note_verify">Подтверждается по студенческому билету; интеграция с MyID в планах</string>
+    <string name="student_discounts_title">ГДЕ ЕСТЬ СКИДКА</string>
+    <string name="student_discounts_empty">Поблизости пока нет мест со скидкой</string>
+</resources>

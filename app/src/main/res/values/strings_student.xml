@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="student_title">Talaba chegirmasi</string>
+    <string name="student_subtitle">Hamkor maskanlarda amal qiladi</string>
+    <string name="student_subtitle_form">Talabalikni tasdiqlash</string>
+
+    <string name="student_guest_title">Chegirma uchun kiring</string>
+    <string name="student_guest_text">Telefon raqamingiz bilan kiring, talabalik guvohnomangizni tasdiqlang va hamkor maskanlarda chegirma oling</string>
+    <string name="student_login">Kirish</string>
+
+    <string name="student_form_title">Talabalikni tasdiqlang</string>
+    <string name="student_form_text">Maʼlumotlaringizni va talabalik guvohnomasi rasmini yuboring. Tasdiqlangach shu yerda chegirma QR-kodi paydo boʻladi.</string>
+    <string name="student_full_name">Ism va familiya</string>
+    <string name="student_full_name_hint">Masalan, Dilnoza Rahimova</string>
+    <string name="student_university">Oliy taʼlim muassasasi</string>
+    <string name="student_university_hint">Masalan, UrDU</string>
+    <string name="student_course">Kurs</string>
+    <string name="student_course_n">%1$d-kurs</string>
+    <string name="student_card_photo">Talabalik guvohnomasi rasmi</string>
+    <string name="student_card_photo_hint">Ism, OTM va amal qilish muddati aniq koʻrinsin</string>
+    <string name="student_pick_photo">Rasm tanlash</string>
+    <string name="student_change_photo">Boshqa rasm tanlash</string>
+    <string name="student_photo_cd">Tanlangan guvohnoma rasmi</string>
+    <string name="student_submit">Yuborish</string>
+    <string name="student_required">Toʻldirish shart</string>
+    <string name="student_photo_required">Guvohnoma rasmini tanlang</string>
+    <string name="student_err_photo_too_large">Rasm juda katta. Kichikroq rasm tanlang</string>
+    <string name="student_err_invalid_photo">Rasmni ochib boʻlmadi. Boshqa rasm tanlang</string>
+    <string name="student_err_submit">Yuborib boʻlmadi. Qayta urinib koʻring</string>
+
+    <string name="student_pending_title">Tekshirilmoqda</string>
+    <string name="student_pending_text">Arizangiz koʻrib chiqilmoqda. Tasdiqlangach shu yerda chegirma QR-kodi paydo boʻladi.</string>
+    <string name="student_rejected_title">Ariza rad etildi</string>
+    <string name="student_rejected_reason">Sabab: %1$s</string>
+    <string name="student_rejected_text">Maʼlumotlarni tekshirib, guvohnoma rasmini qayta yuboring.</string>
+    <string name="student_resubmit">Qayta yuborish</string>
+
+    <string name="student_verified">Tasdiqlangan</string>
+    <string name="student_uni_course">%1$s · %2$d-kurs</string>
+    <string name="student_discount_generic">Talaba chegirmasi</string>
+    <string name="student_discount_chip">−%1$d%% %2$s</string>
+    <string name="student_discount_chip_short">−%1$d%%</string>
+    <string name="student_qr_cd">Chegirma QR-kodi</string>
+    <string name="student_show_cashier">Kassirga koʻrsating · kod %1$s dan soʻng yangilanadi</string>
+    <string name="student_show_cashier_static">Kassirga koʻrsating · kod 5 daqiqada yangilanadi</string>
+    <string name="student_refreshing">Kod yangilanmoqda…</string>
+    <string name="student_qr_error">QR-kodni yuklab boʻlmadi</string>
+    <string name="student_hours">Har kuni %1$s</string>
+    <string name="student_note_scan">Har bir skanerlash biznes panelida tashrif sifatida sanaladi</string>
+    <string name="student_note_verify">Talabalik guvohnomasi orqali tasdiqlanadi; MyID integratsiyasi rejada</string>
+    <string name="student_discounts_title">CHEGIRMA BOR JOYLAR</string>
+    <string name="student_discounts_empty">Yaqin atrofda chegirmali joylar hozircha yoʻq</string>
+</resources>

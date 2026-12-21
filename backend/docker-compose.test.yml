@@ -1,0 +1,31 @@
+# Test run against a throw-away PostGIS (data in tmpfs):
+#   docker compose -f docker-compose.test.yml run --rm --build tests
+#   docker compose -f docker-compose.test.yml down -v
+name: yonimda-test
+
+services:
+  db-test:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_USER: test
+      POSTGRES_PASSWORD: test
+      POSTGRES_DB: test
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U test -d test"]
+      interval: 2s
+      timeout: 5s
+      retries: 60
+
+  tests:
+    build: .
+    image: yonimda-api:test
+    environment:
+      ENV: test
+      DATABASE_URL: postgresql+asyncpg://test:test@db-test:5432/test
+      MEDIA_DIR: /tmp/yonimda-test-media
+    depends_on:
+      db-test:
+        condition: service_healthy
+    command: ["pytest", "-q"]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_logo_cd">Логотип Yonimda</string>
+    <string name="onboarding_tagline">Места рядом — с ценами, студенческими скидками и маршрутом.</string>
+    <string name="onboarding_choose_language">ВЫБЕРИТЕ ЯЗЫК</string>
+    <string name="onboarding_language_group_cd">Язык</string>
+    <string name="onboarding_login">Войти по номеру телефона</string>
+    <string name="onboarding_guest">Продолжить как гость</string>
+</resources>

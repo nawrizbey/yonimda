@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Add venue (Qoshish.dc.html) -->
+    <string name="business_add_title">Maskan qoʻshish</string>
+    <string name="business_add_subtitle">Biznes egalari uchun · 3 qadam</string>
+    <string name="business_step1_title">Egasini tasdiqlash</string>
+    <string name="business_step1_text">Telefon + SMS · MyID orqali tasdiqlash rejada</string>
+    <string name="business_step1_login">Telefon raqam bilan kiring — bosing</string>
+    <string name="business_step2_title">Maskan maʼlumotlari</string>
+    <string name="business_step2_text">Nomi, toifasi va moʻljal</string>
+    <string name="business_step3_title">Menyu va narxlar</string>
+    <string name="business_step3_text">Telegram orqali rasm yoki roʻyxat yuboring</string>
+    <string name="business_step_done_cd">Bajarildi</string>
+    <string name="business_name">Maskan nomi</string>
+    <string name="business_name_hint">Masalan, Lola kafesi</string>
+    <string name="business_category">Toifa</string>
+    <string name="business_category_pick">Toifani tanlang</string>
+    <string name="business_landmark">Moʻljal</string>
+    <string name="business_landmark_hint">Masalan, Markaziy bozor roʻparasida</string>
+    <string name="business_address">Manzil</string>
+    <string name="business_address_hint">Koʻcha va uy raqami</string>
+    <string name="business_contact_name">Aloqa uchun ism</string>
+    <string name="business_phone">Telefon raqam</string>
+    <string name="business_phone_hint">+998 90 123 45 67</string>
+    <string name="business_location_use">Joylashuv: hozirgi joyim</string>
+    <string name="business_location_set">Joylashuv belgilandi · %1$s</string>
+    <string name="business_location_finding">Joylashuv aniqlanmoqda…</string>
+    <string name="business_location_failed">Joylashuvni aniqlab boʻlmadi</string>
+    <string name="business_location_clear">Joylashuvni olib tashlash</string>
+    <string name="business_next_step_note">Keyingi qadam: menyu rasmini Telegram botga yuboring — narxlar avtomatik roʻyxatga aylanadi.</string>
+    <string name="business_submit">Davom etish</string>
+    <string name="business_price_note">Birinchi oy bepul · keyin oyiga [OBUNA NARXI] soʻm</string>
+    <string name="business_required">Toʻldirish shart</string>
+    <string name="business_login_first">Avval telefon raqam bilan kiring</string>
+    <string name="business_submit_error">Arizani yuborib boʻlmadi. Qayta urinib koʻring</string>
+    <string name="business_sent_title">Ariza yuborildi</string>
+    <string name="business_sent_text">Tez orada siz bilan bogʻlanamiz. Tasdiqlangach maskaningiz xaritada chiqadi va biznes paneli ochiladi.</string>
+    <string name="business_done">Tayyor</string>
+
+    <!-- Business panel (Biznes.dc.html) -->
+    <string name="business_panel_title">Biznes paneli</string>
+    <string name="business_verified">Tasdiqlangan</string>
+    <string name="business_period_today">Bugun</string>
+    <string name="business_period_week">Shu hafta</string>
+    <string name="business_period_month">Shu oy</string>
+    <string name="business_period_cd">Davr</string>
+    <string name="business_demand_title">TALABALAR QIDIRDI, LEKIN TOPMADI</string>
+    <string name="business_demand_empty">Bu davrda topilmay qolgan qidiruvlar yoʻq</string>
+    <string name="business_prices_title">NARXINGIZ ATROFDAGILAR BILAN</string>
+    <string name="business_price_line">%1$s: %2$s soʻm</string>
+    <string name="business_prices_empty">Taqqoslash uchun yaqin atrofda oʻxshash taomlar topilmadi</string>
+    <string name="business_scan">QR skanerlash</string>
+    <string name="business_pick_venue">Maskanni tanlang</string>
+    <string name="business_forbidden_title">Bu boʻlim faqat maskan egalari uchun</string>
+    <string name="business_forbidden_text">Maskaningizni qoʻshing — tasdiqlangach biznes paneli shu yerda ochiladi</string>
+    <string name="business_no_venues">Sizda hali tasdiqlangan maskan yoʻq</string>
+    <string name="business_login_required">Biznes paneli uchun kiring</string>
+
+    <!-- Scan -->
+    <string name="business_scan_title">QR skanerlash</string>
+    <string name="business_scan_for">%1$s uchun</string>
+    <string name="business_scan_hint">Talabaning QR-kodini ramka ichiga joylang</string>
+    <string name="business_camera_needed">Skanerlash uchun kameraga ruxsat bering</string>
+    <string name="business_camera_allow">Ruxsat berish</string>
+    <string name="business_camera_settings">Sozlamalarni ochish</string>
+    <string name="business_camera_error">Kamerani ishga tushirib boʻlmadi</string>
+    <string name="business_scan_checking">Tekshirilmoqda…</string>
+    <string name="business_scan_valid">Chegirma tasdiqlandi</string>
+    <string name="business_scan_discount">−%1$d%% %2$s</string>
+    <string name="business_scan_discount_short">−%1$d%% chegirma</string>
+    <string name="business_scan_hours">Chegirma vaqti: %1$s</string>
+    <string name="business_scan_uni_course">%1$s · %2$d-kurs</string>
+    <string name="business_scan_invalid">QR-kod yaroqsiz</string>
+    <string name="business_scan_invalid_text">Bu Yonimda talaba QR-kodi emas yoki u buzilgan.</string>
+    <string name="business_scan_expired">QR-kod eskirgan</string>
+    <string name="business_scan_expired_text">Talabadan ilovada kodni yangilashni soʻrang.</string>
+    <string name="business_scan_not_verified">Talaba tasdiqlanmagan</string>
+    <string name="business_scan_not_verified_text">Bu foydalanuvchining talabalik maqomi tasdiqlanmagan.</string>
+    <string name="business_scan_error">Tekshirib boʻlmadi</string>
+    <string name="business_scan_error_text">Internet aloqasini tekshirib, qayta skanerlang.</string>
+    <string name="business_scan_again">Yana skanerlash</string>
+    <string name="business_login_action">Kirish</string>
+    <string name="business_scan_used">QR-kod ishlatilgan</string>
+    <string name="business_scan_used_text">Bu QR-kod allaqachon ishlatilgan. Talabadan yangilashni soʻrang.</string>
+    <string name="business_metric_qr_visit">Tasdiqlangan chegirmalar</string>
+    <string name="business_scan_offer">Talaba taklifi: %1$s</string>
+</resources>

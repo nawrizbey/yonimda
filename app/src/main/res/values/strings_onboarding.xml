@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_logo_cd">Yonimda logotipi</string>
+    <string name="onboarding_title" translatable="false">Yonimda</string>
+    <string name="onboarding_tagline">Yaqin atrofdagi joylar — narxi, talaba chegirmasi va yoʻli bilan.</string>
+    <string name="onboarding_choose_language">TILNI TANLANG</string>
+    <string name="onboarding_language_group_cd">Til</string>
+    <string name="onboarding_login">Telefon raqam bilan kirish</string>
+    <string name="onboarding_guest">Mehmon sifatida davom etish</string>
+    <!-- Native language names: same in every locale. -->
+    <string name="onboarding_lang_en" translatable="false">English</string>
+    <string name="onboarding_lang_uz" translatable="false">Oʻzbekcha</string>
+    <string name="onboarding_lang_ru" translatable="false">Русский</string>
+</resources>

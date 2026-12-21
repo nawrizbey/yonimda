@@ -1,0 +1,258 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Kirish.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "0 · Kirish",
+      "w": 390,
+      "x": -470,
+      "y": 0
+    },
+    "Kurslar.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "12 · Oʻquv markazi · Kurslar",
+      "w": 390,
+      "x": 1410,
+      "y": 1928
+    },
+    "Main.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "1 · Bosh sahifa",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Maskan.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "3 · Maskan sahifasi",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Menyu.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "9 · Maskan · Menyu",
+      "w": 390,
+      "x": 0,
+      "y": 1928
+    },
+    "Profil.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "8 · Profil",
+      "w": 390,
+      "x": 1410,
+      "y": 964
+    },
+    "Qidiruv.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "5 · Qidiruv",
+      "w": 390,
+      "x": 0,
+      "y": 964
+    },
+    "Saqlangan.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "7 · Saqlangan",
+      "w": 390,
+      "x": 940,
+      "y": 964
+    },
+    "Seanslar.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "11 · Kinoteatr · Seanslar",
+      "w": 390,
+      "x": 940,
+      "y": 1928
+    },
+    "Sharhlar.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "10 · Maskan · Sharhlar",
+      "w": 390,
+      "x": 470,
+      "y": 1928
+    },
+    "Toifa.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "6 · Toifa roʻyxati",
+      "w": 390,
+      "x": 470,
+      "y": 964
+    },
+    "Xarita.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "2 · Xarita",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Yonalish.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "4 · Yoʻnalish",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    },
+    "Byudjet.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "13 · Narx boʻyicha qidiruv",
+      "w": 390,
+      "x": 0,
+      "y": 2892
+    },
+    "Chegirma.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "14 · Talaba chegirmasi (QR)",
+      "w": 390,
+      "x": 470,
+      "y": 2892
+    },
+    "Qoshish.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "15 · Biznes · Maskan qoʻshish",
+      "w": 390,
+      "x": 940,
+      "y": 2892
+    },
+    "Biznes.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "16 · Biznes paneli",
+      "w": 390,
+      "x": 1410,
+      "y": 2892
+    },
+    "Restoran.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "17 · Toifa · Restoran",
+      "w": 390,
+      "x": 0,
+      "y": 3856
+    },
+    "Teatr.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "18 · Toifa · Teatr",
+      "w": 390,
+      "x": 470,
+      "y": 3856
+    },
+    "Spektakl.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "19 · Teatr · Afisha",
+      "w": 390,
+      "x": 940,
+      "y": 3856
+    },
+    "Kinoteatr.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "20 · Toifa · Kinoteatr",
+      "w": 390,
+      "x": 1410,
+      "y": 3856
+    },
+    "Oquv.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "21 · Toifa · Oʻquv markazi",
+      "w": 390,
+      "x": 1880,
+      "y": 3856
+    },
+    "Kongilochar.dc.html": {
+      "h": 844,
+      "is_interactive": true,
+      "radius": 28,
+      "title": "22 · Toifa · Koʻngilochar",
+      "w": 390,
+      "x": 2350,
+      "y": 3856
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-11T21:05:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "sarlavha": {
+      "kind": "title1",
+      "maxW": 1800,
+      "text": "Yonimda — talabalar uchun shahar ilovasi",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Xarita.dc.html",
+    "Maskan.dc.html",
+    "Yonalish.dc.html",
+    "Qidiruv.dc.html",
+    "Toifa.dc.html",
+    "Saqlangan.dc.html",
+    "Profil.dc.html",
+    "Kirish.dc.html",
+    "Menyu.dc.html",
+    "Sharhlar.dc.html",
+    "Seanslar.dc.html",
+    "Kurslar.dc.html",
+    "Byudjet.dc.html",
+    "Chegirma.dc.html",
+    "Qoshish.dc.html",
+    "Biznes.dc.html",
+    "Restoran.dc.html",
+    "Teatr.dc.html",
+    "Spektakl.dc.html",
+    "Kinoteatr.dc.html",
+    "Oquv.dc.html",
+    "Kongilochar.dc.html"
+  ],
+  "pages": [],
+  "title": "Yonimda — asosiy UI"
+}

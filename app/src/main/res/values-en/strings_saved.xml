@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="saved_title">Saved</string>
+    <plurals name="saved_count">
+        <item quantity="one">%1$d place</item>
+        <item quantity="other">%1$d places</item>
+    </plurals>
+    <string name="saved_chip">%1$s · %2$d</string>
+    <string name="saved_all">All</string>
+    <string name="saved_empty_title">Nothing saved yet</string>
+    <string name="saved_empty_text">Save places you like with the bookmark icon — they will show up here</string>
+    <string name="saved_empty_filter">No saved places in this category</string>
+    <string name="saved_guest_title">Sign in to save places</string>
+    <string name="saved_guest_text">Sign in with your phone number and keep your favourite places in one list</string>
+    <string name="saved_login">Sign in</string>
+    <string name="saved_removed">“%1$s” removed from saved</string>
+    <string name="saved_undo">Undo</string>
+    <string name="saved_remove_failed">Couldn’t remove. Please try again</string>
+    <string name="saved_remove_cd">%1$s — remove from saved</string>
+</resources>

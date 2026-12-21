@@ -1,0 +1,90 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="col-12">
+  {% for m in messages %}<div class="alert alert-success">{{ m }}</div>{% endfor %}
+  {% for e in errors %}<div class="alert alert-danger">{{ e }}</div>{% endfor %}
+  {% if uploaded %}
+  <div class="mb-3">{% for u in uploaded %}<img src="{{ u }}" style="height:96px;border-radius:6px;margin:0 8px 8px 0">{% endfor %}</div>
+  {% endif %}
+</div>
+
+<div class="col-lg-4">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Maskan rasmlari</h3></div>
+    <div class="card-body">
+      <form method="post" enctype="multipart/form-data" action="">
+        <input type="hidden" name="target" value="venue">
+        <div class="mb-3">
+          <label class="form-label">Maskan</label>
+          <select name="venue_id" class="form-select" required>
+            <option value="">— tanlang —</option>
+            {% for id, label in venues %}
+            <option value="{{ id }}" {% if selected.venue == id %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Rasmlar (bir nechta tanlash mumkin)</label>
+          <input type="file" name="files" accept="image/*" multiple required class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary">Yuklash</button>
+      </form>
+      {% if photos %}
+      <hr>
+      <div class="text-muted mb-2">Mavjud rasmlar (oʻchirish: «Maskan rasmlari» boʻlimida)</div>
+      {% for id, url in photos %}<img src="{{ url }}" title="#{{ id }}" style="height:64px;border-radius:4px;margin:0 6px 6px 0">{% endfor %}
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<div class="col-lg-4">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Film / spektakl afishasi</h3></div>
+    <div class="card-body">
+      <form method="post" enctype="multipart/form-data" action="">
+        <input type="hidden" name="target" value="show">
+        <div class="mb-3">
+          <label class="form-label">Film / spektakl</label>
+          <select name="show_id" class="form-select" required>
+            <option value="">— tanlang —</option>
+            {% for id, label in shows %}
+            <option value="{{ id }}" {% if selected.show == id %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Afisha rasmi</label>
+          <input type="file" name="files" accept="image/*" required class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary">Yuklash</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="col-lg-4">
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Taom rasmi</h3></div>
+    <div class="card-body">
+      <form method="post" enctype="multipart/form-data" action="">
+        <input type="hidden" name="target" value="item">
+        <div class="mb-3">
+          <label class="form-label">Taom</label>
+          <select name="item_id" class="form-select" required>
+            <option value="">— tanlang —</option>
+            {% for id, label in items %}
+            <option value="{{ id }}" {% if selected.item == id %}selected{% endif %}>{{ label }}</option>
+            {% endfor %}
+          </select>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">Rasm</label>
+          <input type="file" name="files" accept="image/*" required class="form-control">
+        </div>
+        <button type="submit" class="btn btn-primary">Yuklash</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

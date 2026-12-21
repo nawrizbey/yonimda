@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="category_map_cd">Показать на карте</string>
+    <string name="category_filters_cd">Сортировка и фильтры</string>
+    <string name="category_sort_distance">По расстоянию</string>
+    <string name="category_sort_price">Сначала дешевле</string>
+    <string name="category_sort_rating">По рейтингу</string>
+    <string name="category_open_now">Открыто сейчас</string>
+    <string name="category_discount">Скидка студентам</string>
+    <string name="category_within_1km">До 1 км</string>
+    <string name="category_free">Бесплатно</string>
+    <string name="category_today">Сегодня</string>
+    <string name="category_tomorrow">Завтра</string>
+    <string name="category_kids">Для детей</string>
+    <string name="category_section_languages">Языки</string>
+    <string name="category_section_it">IT</string>
+    <string name="category_section_exact">Точные науки</string>
+    <string name="category_empty">Нет мест по выбранным фильтрам</string>
+    <string name="category_reset">Сбросить фильтры</string>
+    <string name="category_load_more_error">Не удалось загрузить. Повторить</string>
+</resources>

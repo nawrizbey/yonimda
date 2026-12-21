@@ -1,0 +1,67 @@
+# Production stack. The host nginx (4aral.uz) proxies https://4aral.uz/yonimda/ -> 127.0.0.1:8110
+# (see deploy/nginx-yonimda.conf). Only the api publishes a port, and only on localhost.
+name: yonimda
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-yonimda}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-yonimda}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      # TCP check: the temporary server used during first-time init listens on the socket only.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+    mem_limit: 1g
+
+  api:
+    build: .
+    image: yonimda-api:latest
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-yonimda}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB:-yonimda}
+      MEDIA_DIR: /data/media
+      OSRM_FOOT_URL: http://osrm-foot:5000
+      OSRM_CAR_URL: http://osrm-car:5000
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - media:/data   # /data/media (public photos) + /data/private (student cards)
+    ports:
+      - "127.0.0.1:8110:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+    mem_limit: 1g
+
+  osrm-foot:
+    image: ghcr.io/project-osrm/osrm-backend:v5.27.1
+    restart: unless-stopped
+    command: osrm-routed --algorithm mld /data/foot/uzbekistan-latest.osrm
+    volumes:
+      - ./osrm-data:/data:ro
+    mem_limit: 1g
+
+  osrm-car:
+    image: ghcr.io/project-osrm/osrm-backend:v5.27.1
+    restart: unless-stopped
+    command: osrm-routed --algorithm mld /data/car/uzbekistan-latest.osrm
+    volumes:
+      - ./osrm-data:/data:ro
+    mem_limit: 1g
+
+volumes:
+  pgdata:
+  media:

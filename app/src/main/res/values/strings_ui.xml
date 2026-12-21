@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_back">Orqaga</string>
+    <string name="ui_clear">Tozalash</string>
+    <string name="ui_close">Yopish</string>
+    <string name="ui_share">Ulashish</string>
+    <string name="ui_search">Qidiruv</string>
+    <string name="ui_search_hint">Joy yoki xizmatni qidiring</string>
+    <string name="ui_save">Saqlash</string>
+    <string name="ui_unsave">Saqlanganlardan olib tashlash</string>
+    <string name="ui_show_on_map">Xaritada koʻrish</string>
+    <string name="ui_see_all">Barchasi</string>
+    <string name="ui_retry">Qayta urinish</string>
+    <string name="ui_loading">Yuklanmoqda…</string>
+    <string name="ui_error_title">Nimadir xato ketdi</string>
+    <string name="ui_error_network">Internet aloqasini tekshirib, qayta urinib koʻring</string>
+    <string name="ui_error_generic">Maʼlumotni yuklab boʻlmadi</string>
+    <string name="ui_empty_title">Hech narsa topilmadi</string>
+    <string name="ui_photo_placeholder">Rasm oʻrni</string>
+    <string name="ui_open">Ochiq</string>
+    <string name="ui_closed">Yopiq</string>
+    <string name="ui_verified">Tasdiqlangan</string>
+    <string name="ui_no_rating">Yangi</string>
+    <string name="ui_rating_cd">Reyting %1$s, %2$d ta sharh</string>
+    <string name="ui_distance_cd">Masofa: %1$s</string>
+    <string name="ui_nav_home">Bosh sahifa</string>
+    <string name="ui_nav_map">Xarita</string>
+    <string name="ui_nav_saved">Saqlangan</string>
+    <string name="ui_nav_profile">Profil</string>
+    <string name="ui_demo">Demo</string>
+</resources>

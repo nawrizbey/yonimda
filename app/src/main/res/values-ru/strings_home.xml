@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_logo">Yonimda</string>
+    <string name="home_logo_cd">Логотип Yonimda</string>
+    <string name="home_city_default">Ургенч</string>
+    <string name="home_city_cd">Выбрать город: %1$s</string>
+    <string name="home_title">Куда пойдём?</string>
+    <string name="home_search_hint">Например: обед до 20 000 сум</string>
+    <string name="home_afisha_title">Что сегодня?</string>
+    <string name="home_afisha_link">Афиша</string>
+    <string name="home_afisha_empty">Сегодня сеансов больше нет</string>
+    <string name="home_poster_cd">Постер</string>
+    <string name="home_nearby_title">Рядом</string>
+    <string name="home_nearby_map">На карте</string>
+    <string name="home_nearby_empty">Поблизости ничего не найдено</string>
+    <string name="home_location_hint">Разрешите доступ к геолокации — покажем ближайшие места</string>
+    <string name="home_location_allow">Разрешить</string>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_search_hint">Search places or services</string>
+    <string name="map_search_cd">Search</string>
+    <string name="map_filter_all">All</string>
+    <string name="map_my_location">My location</string>
+    <string name="map_selected_venue">Selected place</string>
+    <string name="map_rating_line">(%1$d) · %2$s</string>
+    <string name="map_directions">Directions</string>
+    <string name="map_details">Details</string>
+    <string name="map_close_preview">Close</string>
+    <string name="map_load_error">Couldn’t load places on the map</string>
+    <string name="map_network_error">No internet connection</string>
+    <string name="map_retry">Retry</string>
+    <string name="map_empty">No places in this category yet</string>
+    <string name="map_location_denied">Location permission not granted</string>
+    <string name="map_location_unknown">Couldn’t find your location</string>
+    <string name="map_venues_cd">%1$d places on the map</string>
+
+    <string name="map_route_back">Back</string>
+    <string name="map_route_from_me">My location</string>
+    <string name="map_route_from_demo">Urgench centre (demo)</string>
+    <string name="map_route_swap">Swap start and destination</string>
+    <string name="map_route_details">Route details</string>
+    <string name="map_route_map_cd">Route on the map: from %1$s to %2$s</string>
+    <string name="map_mode_foot">Walk</string>
+    <string name="map_mode_car">Car</string>
+    <string name="map_mode_bus">Bus</string>
+    <string name="map_mode_taxi">Taxi</string>
+    <string name="map_mode_soon">Coming soon</string>
+    <string name="map_mode_cd">%1$s, %2$s</string>
+    <string name="map_route_start">Start</string>
+    <string name="map_route_loading">Calculating route…</string>
+    <string name="map_route_no_route">No route found to this place</string>
+    <string name="map_route_unavailable">The routing service is temporarily unavailable. Please try again a bit later.</string>
+    <string name="map_route_error">Couldn’t load the route</string>
+    <string name="map_route_venue_error">Couldn’t load the place</string>
+    <string name="map_location_needed_title">Your location is needed</string>
+    <string name="map_location_needed_text">Allow location access to draw the route. Or view a demo route from Urgench centre.</string>
+    <string name="map_location_off_text">Couldn’t determine your location. Check that GPS is on, or view a demo route from Urgench centre.</string>
+    <string name="map_location_allow">Allow</string>
+    <string name="map_location_settings">Open settings</string>
+    <string name="map_use_demo">From Urgench centre</string>
+    <string name="map_steps_title">Directions</string>
+
+    <!-- Navigatsiya -->
+    <string name="map_nav_then">Then: %1$s</string>
+    <string name="map_nav_recenter">Re-centre</string>
+    <string name="map_nav_rerouting">Recalculating route…</string>
+    <string name="map_nav_end">End</string>
+    <string name="map_nav_arrive_at">Arrive at %1$s</string>
+    <string name="map_nav_arrived">You have arrived</string>
+    <string name="map_nav_close">Close</string>
+    <string name="map_nav_m">%1$d m</string>
+    <string name="map_nav_km">%1$s km</string>
+    <string name="map_nav_min">%1$d min</string>
+    <string name="map_nav_h_min">%1$d h %2$d min</string>
+    <string name="map_nav_follow_route">Follow the route</string>
+    <string name="map_nav_demo_hint">Navigation starts from your real location. Find your location first.</string>
+    <string name="map_nav_use_location">Start from my location</string>
+    <string name="map_about_title">About the map</string>
+    <string name="map_about_server">The map and directions run on the Yonimda server (4aral.uz), with no third-party map services.</string>
+    <string name="map_about_osm">Map data: © OpenStreetMap contributors (ODbL licence). Map schema: © OpenMapTiles.</string>
+    <string name="map_about_names">Street and place names are shown in Uzbek Latin script.</string>
+    <string name="map_about_report">Spotted a mistake? Tell us via Profile → Help and contact.</string>
+    <string name="map_about_license">Licence</string>
+    <string name="map_about_close">Close</string>
+</resources>

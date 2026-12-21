@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_title">Kirish</string>
+    <string name="auth_phone_title">Telefon raqamingiz</string>
+    <string name="auth_phone_subtitle">Raqamingizga 5 xonali tasdiqlash kodini SMS orqali yuboramiz.</string>
+    <string name="auth_phone_label">Telefon raqam</string>
+    <string name="auth_phone_prefix" translatable="false">+998</string>
+    <string name="auth_phone_placeholder" translatable="false">90 123 45 67</string>
+    <string name="auth_send_code">Kod olish</string>
+    <string name="auth_code_title">Kodni kiriting</string>
+    <string name="auth_code_subtitle">%1$s raqamiga SMS orqali yuborilgan 5 xonali kod</string>
+    <string name="auth_code_label">Tasdiqlash kodi</string>
+    <string name="auth_change_phone">Raqamni oʻzgartirish</string>
+    <string name="auth_resend_in">Kodni qayta yuborish · %1$s</string>
+    <string name="auth_resend">Kodni qayta yuborish</string>
+    <string name="auth_code_sent">Yangi kod yuborildi</string>
+    <string name="auth_dev_code">Test kodi: %1$s</string>
+    <string name="auth_dev_code_cd">Test kodi %1$s. Kiritish uchun bosing</string>
+    <string name="auth_verify">Tasdiqlash</string>
+    <string name="auth_name_title">Ismingiz nima?</string>
+    <string name="auth_name_subtitle">Ism sharhlaringiz yonida koʻrinadi. Uni keyinroq ham qoʻshish mumkin.</string>
+    <string name="auth_name_label">Ism</string>
+    <string name="auth_name_placeholder">Masalan, Dilnoza</string>
+    <string name="auth_name_save">Davom etish</string>
+    <string name="auth_name_skip">Oʻtkazib yuborish</string>
+    <string name="auth_error_invalid_phone">Telefon raqam notoʻgʻri. 9 ta raqamni kiriting.</string>
+    <string name="auth_error_invalid_code">Kod notoʻgʻri. Tekshirib, qayta kiriting.</string>
+    <string name="auth_error_code_expired">Kodning muddati tugagan. Yangi kod oling.</string>
+    <string name="auth_error_too_many_attempts">Urinishlar soni tugadi. Yangi kod oling.</string>
+    <string name="auth_error_too_many_requests">Juda tez-tez soʻralmoqda. Biroz kutib, qayta urinib koʻring.</string>
+    <string name="auth_error_daily_limit">Bugungi SMS limiti tugadi. Ertaga urinib koʻring.</string>
+    <string name="auth_error_sms_failed">SMS yuborib boʻlmadi. Birozdan soʻng qayta urinib koʻring.</string>
+    <string name="auth_error_network">Internet aloqasi yoʻq. Tekshirib, qayta urinib koʻring.</string>
+    <string name="auth_error_user_blocked">Hisobingiz bloklangan. Yordam xizmatiga murojaat qiling.</string>
+    <string name="auth_error_generic">Nimadir xato ketdi. Qayta urinib koʻring.</string>
+</resources>

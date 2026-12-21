@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="student_title">Student discount</string>
+    <string name="student_subtitle">Valid at partner venues</string>
+    <string name="student_subtitle_form">Student verification</string>
+
+    <string name="student_guest_title">Sign in to get the discount</string>
+    <string name="student_guest_text">Sign in with your phone number, verify your student ID and get discounts at partner venues</string>
+    <string name="student_login">Sign in</string>
+
+    <string name="student_form_title">Verify your student status</string>
+    <string name="student_form_text">Send your details and a photo of your student ID. Once approved, your discount QR code will appear here.</string>
+    <string name="student_full_name">Full name</string>
+    <string name="student_full_name_hint">e.g. Dilnoza Rahimova</string>
+    <string name="student_university">University</string>
+    <string name="student_university_hint">e.g. UrSU</string>
+    <string name="student_course">Year</string>
+    <string name="student_course_n">Year %1$d</string>
+    <string name="student_card_photo">Student ID photo</string>
+    <string name="student_card_photo_hint">Name, university and expiry date must be clearly visible</string>
+    <string name="student_pick_photo">Choose photo</string>
+    <string name="student_change_photo">Choose another photo</string>
+    <string name="student_photo_cd">Selected student ID photo</string>
+    <string name="student_submit">Submit</string>
+    <string name="student_required">Required</string>
+    <string name="student_photo_required">Choose a photo of your student ID</string>
+    <string name="student_err_photo_too_large">The photo is too large. Choose a smaller one</string>
+    <string name="student_err_invalid_photo">Couldn’t open the photo. Choose another one</string>
+    <string name="student_err_submit">Couldn’t submit. Please try again</string>
+
+    <string name="student_pending_title">Under review</string>
+    <string name="student_pending_text">Your application is being reviewed. Once approved, your discount QR code will appear here.</string>
+    <string name="student_rejected_title">Application rejected</string>
+    <string name="student_rejected_reason">Reason: %1$s</string>
+    <string name="student_rejected_text">Check your details and send the student ID photo again.</string>
+    <string name="student_resubmit">Submit again</string>
+
+    <string name="student_verified">Verified</string>
+    <string name="student_uni_course">%1$s · year %2$d</string>
+    <string name="student_discount_generic">Student discount</string>
+    <string name="student_discount_chip">−%1$d%% %2$s</string>
+    <string name="student_discount_chip_short">−%1$d%%</string>
+    <string name="student_qr_cd">Discount QR code</string>
+    <string name="student_show_cashier">Show it to the cashier · code refreshes in %1$s</string>
+    <string name="student_show_cashier_static">Show it to the cashier · code refreshes every 5 minutes</string>
+    <string name="student_refreshing">Refreshing code…</string>
+    <string name="student_qr_error">Couldn’t load the QR code</string>
+    <string name="student_hours">Daily %1$s</string>
+    <string name="student_note_scan">Every scan counts as a visit in the business panel</string>
+    <string name="student_note_verify">Verified with a student ID; MyID integration is planned</string>
+    <string name="student_discounts_title">WHERE THE DISCOUNT WORKS</string>
+    <string name="student_discounts_empty">No discount venues nearby yet</string>
+</resources>

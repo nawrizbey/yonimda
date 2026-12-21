@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Profil</string>
+    <string name="profile_avatar_cd">Profil rasmi</string>
+    <string name="profile_guest">Mehmon</string>
+    <string name="profile_guest_subtitle">Hisobga kirilmagan</string>
+    <string name="profile_login">Kirish</string>
+    <string name="profile_no_name">Ism kiritilmagan</string>
+    <string name="profile_student_verified">Talaba · tasdiqlangan</string>
+    <string name="profile_student_pending">Talaba · tekshirilmoqda</string>
+    <string name="profile_student_rejected">Talaba · rad etilgan</string>
+    <string name="profile_section_settings">SOZLAMALAR</string>
+    <string name="profile_language">Til</string>
+    <string name="profile_city">Shahar</string>
+    <string name="profile_section_venues">MASKANLAR</string>
+    <string name="profile_add_venue">Maskan qoʻshish</string>
+    <string name="profile_business">Biznes paneli</string>
+    <string name="profile_business_hint">Biznes egasimisiz?</string>
+    <string name="profile_section_student">TALABA</string>
+    <string name="profile_student_discounts">Talaba chegirmalari</string>
+    <string name="profile_qr">QR-kod</string>
+    <string name="profile_section_help">YORDAM</string>
+    <string name="profile_help">Yordam va aloqa</string>
+    <string name="profile_about">Ilova haqida</string>
+    <string name="profile_logout">Chiqish</string>
+    <string name="profile_logout_title">Hisobdan chiqasizmi?</string>
+    <string name="profile_logout_text">Saqlangan joylar va talaba QR-kodi uchun qayta kirishingiz kerak boʻladi.</string>
+    <string name="profile_cancel">Bekor qilish</string>
+    <string name="profile_close">Yopish</string>
+    <string name="profile_choose_language">Tilni tanlang</string>
+    <string name="profile_choose_city">Shaharni tanlang</string>
+    <string name="profile_city_default" translatable="false">Urganch</string>
+    <string name="profile_city_error">Shaharlar roʻyxatini yuklab boʻlmadi</string>
+    <string name="profile_city_save_error">Shaharni saqlab boʻlmadi. Qayta urinib koʻring.</string>
+    <string name="profile_me_error">Profil maʼlumotlarini yangilab boʻlmadi</string>
+    <string name="profile_selected_cd">Tanlangan</string>
+</resources>

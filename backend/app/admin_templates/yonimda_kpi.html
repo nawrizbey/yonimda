@@ -1,0 +1,40 @@
+{% extends "sqladmin/layout.html" %}
+{% block content %}
+<div class="col-12">
+  <div class="card mb-3">
+    <div class="card-header">
+      <h3 class="card-title">Pilot KPI</h3>
+      <div class="card-subtitle text-muted ms-3">{{ generated_at }} · JSON: <code>/api/v1/admin/kpi</code></div>
+    </div>
+    <div class="table-responsive">
+      <table class="table table-vcenter card-table">
+        <thead><tr><th>Koʻrsatkich</th><th class="text-end">Oxirgi 7 kun</th><th class="text-end">Jami</th></tr></thead>
+        <tbody>
+        {% for label, week, total in rows %}
+          <tr><td>{{ label }}</td>
+              <td class="text-end">{{ "—" if week is none else week }}</td>
+              <td class="text-end">{{ "—" if total is none else total }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header"><h3 class="card-title">Hozirgi holat</h3></div>
+    <div class="table-responsive">
+      <table class="table table-vcenter card-table">
+        <tbody>
+        {% for label, value in snapshot %}
+          <tr><td>{{ label }}</td><td class="text-end">{{ "—" if value is none else value }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <div class="card-footer text-muted">
+      Faol foydalanuvchi = tizimga kirgan va hodisa/qidiruv/sharh/QR yozuvi qoldirgan foydalanuvchi (mehmonlar hisoblanmaydi).
+      Narx eskirgan = narx {{ stale_days }} kundan ortiq yangilanmagan. Demo maskanlar «demo» tegi bilan belgilanadi
+      (Maskanlar → tanlash → «Haqiqiy maʼlumot» amali).
+    </div>
+  </div>
+</div>
+{% endblock %}

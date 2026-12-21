@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_title">Sign in</string>
+    <string name="auth_phone_title">Your phone number</string>
+    <string name="auth_phone_subtitle">We\'ll text you a 5-digit confirmation code.</string>
+    <string name="auth_phone_label">Phone number</string>
+    <string name="auth_send_code">Get code</string>
+    <string name="auth_code_title">Enter the code</string>
+    <string name="auth_code_subtitle">The 5-digit code we texted to %1$s</string>
+    <string name="auth_code_label">Confirmation code</string>
+    <string name="auth_change_phone">Change number</string>
+    <string name="auth_resend_in">Resend code · %1$s</string>
+    <string name="auth_resend">Resend code</string>
+    <string name="auth_code_sent">New code sent</string>
+    <string name="auth_dev_code">Test code: %1$s</string>
+    <string name="auth_dev_code_cd">Test code %1$s. Tap to fill in</string>
+    <string name="auth_verify">Confirm</string>
+    <string name="auth_name_title">What\'s your name?</string>
+    <string name="auth_name_subtitle">Your name appears next to your reviews. You can add it later too.</string>
+    <string name="auth_name_label">Name</string>
+    <string name="auth_name_placeholder">e.g. Dilnoza</string>
+    <string name="auth_name_save">Continue</string>
+    <string name="auth_name_skip">Skip</string>
+    <string name="auth_error_invalid_phone">Invalid phone number. Enter 9 digits.</string>
+    <string name="auth_error_invalid_code">Wrong code. Check it and try again.</string>
+    <string name="auth_error_code_expired">The code has expired. Request a new one.</string>
+    <string name="auth_error_too_many_attempts">Too many attempts. Request a new code.</string>
+    <string name="auth_error_too_many_requests">Too many requests. Wait a moment and try again.</string>
+    <string name="auth_error_daily_limit">Today\'s SMS limit is reached. Try again tomorrow.</string>
+    <string name="auth_error_sms_failed">Couldn\'t send the SMS. Try again a bit later.</string>
+    <string name="auth_error_network">No internet connection. Check it and try again.</string>
+    <string name="auth_error_user_blocked">Your account is blocked. Please contact support.</string>
+    <string name="auth_error_generic">Something went wrong. Please try again.</string>
+</resources>
