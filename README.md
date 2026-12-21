@@ -69,10 +69,11 @@ Android Studio’da oching yoki:
 ./gradlew :app:assembleDebug
 ```
 
-Server manzili `app/build.gradle.kts` dagi `API_BASE_URL` da. Tayyor APK — GitHub **Releases** bo‘limida.
+Server manzili `app/build.gradle.kts` dagi `API_BASE_URL` da.
 
 ## Demo
 
+- **APK yuklab olish:** [yonimda-test.apk](https://github.com/nawrizbey/yonimda/releases/download/v1.0/yonimda-test.apk) (Android 7.0+, 17 MB)
 - Video (1 daqiqa): [`docs/Yonimda_MVP_demo_10mb.mp4`](docs/Yonimda_MVP_demo_10mb.mp4)
 - Pitch: [`docs/Yonimda_pitch_Qareken.pdf`](docs/Yonimda_pitch_Qareken.pdf)
 - Test kirish (SMS test rejimida, kod ilovada ko‘rsatiladi):
